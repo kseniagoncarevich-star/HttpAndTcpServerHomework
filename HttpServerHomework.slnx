@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Client/Client.csproj" Id="c2b0d86a-5216-4dc0-a0d1-ceda52eddfb1" />
+  <Project Path="Core/Core.csproj" Id="b354cfa5-8fd0-4aa8-97af-f02396b3d89f" />
+  <Project Path="HttpClient/HttpClient.csproj" Id="46f3960f-133c-45b6-82fb-a5872e6127c4" />
+  <Project Path="HttpServer/HttpServer.csproj" />
+  <Project Path="TCPServer/TcpServer.csproj" Id="0e2aa4ad-31bc-41b0-baa0-10677204c2de" />
+</Solution>
